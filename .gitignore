@@ -1,0 +1,7 @@
+ecu/*.o
+ecu/src/*.o
+ecu/test_gate
+ecu/libiaisogate.a
+__pycache__/
+*.egg-info/
+.pytest_cache/

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sf-smartvehicleguard"
+dynamic = ["version"]
+description = "Automotive device governance on the iaiso-governor core: R155/R156/ISO 21434-aware adapters for BMW Neue Klasse, Mercedes MB.OS and generic OEM backends."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "SmartTasksOrg" }]
+keywords = ["automotive", "governance", "ota", "r155", "r156", "iso21434", "uds", "doip"]
+dependencies = ["iaiso-governor>=0.1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "sf_smartvehicleguard._version.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
